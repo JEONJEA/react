@@ -18,7 +18,7 @@ function App() {
       </div>
       <h1>Vite + React(파이팅)</h1>
       <div className="card">
-        <button onClick={() => setCount((count) => count + 2)}>
+        <button onClick={() => setCount((count) => count + 8)}>
           count is {count}
         </button>
         <p>
@@ -27,6 +27,9 @@ function App() {
       </div>
       <p className="read-the-docs">
         Click on the Vite and React logos to learn more
+      </p>
+      <p style={{ color: "red", fontSize: "24px", fontWeight: "bold" }}>
+        리액트를 배웁니다.
       </p>
     </>
   );
